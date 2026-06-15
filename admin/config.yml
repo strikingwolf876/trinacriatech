@@ -9,7 +9,7 @@
 
 backend:
   name: github
-  repo: OWNER/NOTES_REPO   # <-- owner/repo of the repo that HOLDS YOUR NOTES
+  repo: strikingwolf876/trinacriatech-notes   # <-- owner/repo of the repo that HOLDS YOUR NOTES
   branch: main
   # No `base_url`: MVP uses Sveltia's built-in "Sign in with Token" (PAT) login.
   # editorial_workflow is intentionally omitted — unimplemented upstream as of 2026.
